@@ -1,3 +1,4 @@
+/* Set the site's default colors, typography, and scrollbar appearance. */
 body {
     background: #0b1f44;
     color: #ffffff;
@@ -63,10 +64,12 @@ body {
     color: #ffab00;
 }
 
+/* Keep the main page content from spilling outside the viewport. */
 main {
     overflow: hidden;
 }
 
+/* Build the homepage banner and its decorative badge. */
 .hero {
     align-items: center;
     background: radial-gradient(circle at 75% 35%, rgba(74, 144, 226, 0.42), transparent 30%), linear-gradient(120deg, #0b1f44 0%, #142f68 55%, #2a5298 100%);
@@ -166,6 +169,7 @@ h1 span {
     width: 175px;
 }
 
+/* Style shared headings, small labels, and call-to-action buttons. */
 .hero-badge strong {
     font-size: 3.8rem;
     letter-spacing: -0.1em;
@@ -184,6 +188,7 @@ h1 span {
     padding: 92px clamp(24px, 7vw, 90px);
 }
 
+/* Arrange the featured brands and image section on the homepage. */
 .brands-section {
     align-items: end;
     background: #181818;
@@ -249,6 +254,7 @@ h1 span {
     margin-left: 8px;
 }
 
+/* Display the available model scales as a set of cards. */
 .scale-section {
     background: #0b1f44;
 }
@@ -293,6 +299,7 @@ h1 span {
     font-size: 0.7rem;
 }
 
+/* Style the shared footer at the bottom of every page. */
 footer {
     align-items: center;
     background: #121212;
@@ -318,6 +325,7 @@ footer a {
     text-decoration: none;
 }
 
+/* Stack homepage and navigation elements on smaller screens. */
 @media (max-width: 700px) {
     .header {
         align-items: flex-start;
@@ -355,5 +363,1107 @@ footer a {
         align-items: flex-start;
         flex-direction: column;
         gap: 14px;
+    }
+}
+
+/* Introduce the store page with a full-width banner. */
+.store-hero {
+    background: radial-gradient(circle at 85% 50%, rgba(74, 144, 226, 0.4), transparent 28%), linear-gradient(120deg, #0b1f44, #2a5298);
+    padding: 78px clamp(24px, 8vw, 110px);
+}
+
+.store-hero h1 {
+    font-size: clamp(2.8rem, 6vw, 5.5rem);
+    margin-bottom: 20px;
+    max-width: 760px;
+}
+
+.store-hero-text {
+    color: #d3def2;
+    line-height: 1.7;
+    margin-bottom: 0;
+    max-width: 530px;
+}
+
+/* Lay out store filters beside the product results. */
+.store-layout {
+    align-items: start;
+    background: #181818;
+    display: grid;
+    gap: clamp(28px, 5vw, 70px);
+    grid-template-columns: 230px minmax(0, 1fr);
+    padding: 70px clamp(24px, 8vw, 110px) 100px;
+}
+
+.store-filters {
+    background: #0b1f44;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 26px 22px;
+    position: sticky;
+    top: 20px;
+}
+
+.filter-heading h2 {
+    font-size: 1.6rem;
+    letter-spacing: -0.04em;
+    margin-bottom: 30px;
+}
+
+.filter-group {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    margin: 0;
+    padding: 22px 0;
+}
+
+.filter-group legend,
+.price-filter > label {
+    color: #ffffff;
+    font-size: 0.77rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.filter-group label {
+    align-items: center;
+    color: #b7c8e5;
+    cursor: pointer;
+    display: flex;
+    font-size: 0.88rem;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.filter-group input[type="checkbox"] {
+    accent-color: #ffab00;
+    height: 16px;
+    width: 16px;
+}
+
+/* Style the store price filter and its reset control. */
+.price-filter > label {
+    display: flex;
+    justify-content: space-between;
+}
+
+.price-filter strong {
+    color: #ffab00;
+}
+
+#price-range {
+    accent-color: #ffab00;
+    cursor: pointer;
+    width: 100%;
+}
+
+.range-labels {
+    color: #8095b9;
+    display: flex;
+    font-size: 0.7rem;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+.clear-filters {
+    background: transparent;
+    border: 1px solid #4a90e2;
+    color: #d3def2;
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 11px 14px;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.clear-filters:hover {
+    border-color: #ffab00;
+    color: #ffab00;
+}
+
+/* Arrange the product count and product cards in the results area. */
+.results-heading {
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    color: #aeb8c9;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 28px;
+    padding-bottom: 17px;
+}
+
+.results-heading p,
+.results-heading span {
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.results-heading strong {
+    color: #ffab00;
+}
+
+.store-items {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.store-item {
+    background: #252525;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.store-item:hover {
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+    transform: translateY(-5px);
+}
+
+.store-item[hidden] {
+    display: none;
+}
+
+.store-item > img {
+    background: #f0f3f8;
+    height: 210px;
+    object-fit: contain;
+    padding: 12px;
+    width: calc(100% - 24px);
+}
+
+.item-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.item-brand {
+    color: #ffab00;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.item-brand span {
+    color: #7084a6;
+    margin: 0 5px;
+}
+
+.store-item h3 {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.store-item .price {
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin: auto 0 4px;
+}
+
+.store-item .button {
+    align-self: flex-start;
+    font-size: 0.68rem;
+    margin-top: 12px;
+    padding: 12px 14px;
+}
+
+.no-results {
+    color: #aeb8c9;
+    padding: 40px 0;
+}
+
+/* Reduce the number of store columns as the screen narrows. */
+@media (max-width: 900px) {
+    .store-layout {
+        grid-template-columns: 190px minmax(0, 1fr);
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .store-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Stack store filters and products on narrow screens. */
+@media (max-width: 620px) {
+    .store-layout {
+        display: block;
+        padding-top: 40px;
+    }
+
+    .store-filters {
+        margin-bottom: 40px;
+        position: static;
+    }
+
+    .store-items {
+        grid-template-columns: 1fr;
+    }
+
+    .results-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+/* Style product links and the product detail page. */
+.store-item h3 a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.store-item h3 a:hover {
+    color: #ffab00;
+}
+
+.store-item-image {
+    background: #f0f3f8;
+    display: block;
+    height: 210px;
+    padding: 12px;
+    width: calc(100% - 24px);
+}
+
+.store-item-image img {
+    height: 100%;
+    object-fit: contain;
+    padding: 0;
+    width: 100%;
+}
+
+.product-detail {
+    background: #181818;
+    min-height: 620px;
+    padding: 42px clamp(24px, 8vw, 110px) 90px;
+}
+
+.breadcrumb {
+    color: #8095b9;
+    font-size: 0.78rem;
+    margin-bottom: 28px;
+}
+
+.breadcrumb a {
+    color: #d3def2;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #ffab00;
+}
+
+.product-detail-grid {
+    display: grid;
+    gap: clamp(35px, 7vw, 90px);
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+}
+
+.product-gallery {
+    align-items: center;
+    background: #f0f3f8;
+    display: flex;
+    min-height: 500px;
+    overflow: hidden;
+    padding: 30px;
+}
+
+.product-gallery img {
+    display: block;
+    max-height: 440px;
+    object-fit: contain;
+    width: 100%;
+}
+
+.product-summary {
+    align-self: center;
+}
+
+.product-summary .eyebrow {
+    margin-bottom: 12px;
+}
+
+.product-summary h1 {
+    font-size: clamp(2.2rem, 5vw, 4.3rem);
+    line-height: 1;
+    margin-bottom: 18px;
+}
+
+.product-summary .price {
+    color: #ffab00;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.product-description {
+    color: #c0cbe0;
+    line-height: 1.8;
+}
+
+.product-specs {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    margin: 28px 0;
+}
+
+.product-specs div {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+.product-specs div + div {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.product-specs span {
+    color: #8095b9;
+}
+
+.product-specs strong {
+    color: #ffffff;
+}
+
+.product-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.product-actions .button {
+    margin: 0;
+}
+
+.quantity {
+    align-items: center;
+    background: #252525;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    display: flex;
+}
+
+.quantity button {
+    background: transparent;
+    border: 0;
+    color: #ffffff;
+    cursor: pointer;
+    height: 48px;
+    width: 38px;
+}
+
+.quantity input {
+    background: transparent;
+    border: 0;
+    color: #ffffff;
+    text-align: center;
+    width: 38px;
+}
+
+.stock {
+    color: #9fc8ff;
+    font-size: 0.75rem;
+    margin-top: 16px;
+}
+
+/* Create the contact page banner and its introductory layout. */
+.contact-hero {
+    background: radial-gradient(circle at 82% 45%, rgba(74, 144, 226, 0.38), transparent 28%), linear-gradient(120deg, #0b1f44, #2a5298);
+    padding: 82px clamp(24px, 8vw, 110px) 76px;
+}
+
+.contact-hero h1 {
+    font-size: clamp(3.2rem, 8vw, 6rem);
+    margin-bottom: 20px;
+}
+
+.contact-hero h1 span {
+    color: #ffab00;
+}
+
+.contact-hero > p:last-child {
+    color: #d3def2;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 0;
+    max-width: 550px;
+}
+
+.contact-layout {
+    align-items: start;
+    background: #181818;
+    display: grid;
+    gap: clamp(40px, 8vw, 110px);
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    padding: 82px clamp(24px, 8vw, 110px) 100px;
+}
+
+.contact-intro {
+    padding-top: 12px;
+}
+
+.contact-intro h2 {
+    font-size: clamp(2rem, 4vw, 3.3rem);
+    letter-spacing: -0.05em;
+    line-height: 1.04;
+    margin-bottom: 20px;
+    max-width: 480px;
+}
+
+.contact-intro > p:not(.eyebrow) {
+    color: #aeb8c9;
+    line-height: 1.8;
+    max-width: 450px;
+}
+
+/* Present the contact topics as a short numbered list. */
+.contact-points {
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    margin-top: 36px;
+}
+
+.contact-point {
+    align-items: start;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    display: grid;
+    gap: 18px;
+    grid-template-columns: 35px minmax(0, 1fr);
+    padding: 20px 0;
+}
+
+.contact-point-number {
+    color: #ffab00;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    padding-top: 3px;
+}
+
+.contact-point h3 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+
+.contact-point p {
+    color: #aeb8c9;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.contact-store-link {
+    color: #ffffff;
+    display: inline-flex;
+    font-size: 0.78rem;
+    font-weight: 800;
+    gap: 20px;
+    letter-spacing: 0.1em;
+    margin-top: 26px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.contact-store-link span {
+    color: #ffab00;
+    transition: transform 0.2s ease;
+}
+
+.contact-store-link:hover {
+    color: #ffab00;
+}
+
+.contact-store-link:hover span {
+    transform: translateX(4px);
+}
+
+/* Style contact form fields and their focus state. */
+.contact-form {
+    background: #0b1f44;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: clamp(24px, 4vw, 44px);
+}
+
+.contact-form-heading {
+    margin-bottom: 28px;
+}
+
+.contact-form-heading .eyebrow {
+    margin-bottom: 12px;
+}
+
+.contact-form-heading h2 {
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    letter-spacing: -0.04em;
+    margin-bottom: 10px;
+}
+
+.contact-form-heading > p:last-child {
+    color: #aeb8c9;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.contact-form-row {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.contact-field {
+    margin-bottom: 20px;
+}
+
+.contact-field label {
+    color: #ffffff;
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 9px;
+    text-transform: uppercase;
+}
+
+.contact-field label span {
+    color: #8095b9;
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.contact-field input,
+.contact-field textarea {
+    background: #142f68;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 0;
+    box-sizing: border-box;
+    color: #ffffff;
+    font: inherit;
+    font-size: 0.9rem;
+    padding: 13px 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    width: 100%;
+}
+
+.contact-field textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+    color: #9aaccb;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+    border-color: #ffab00;
+    box-shadow: 0 0 0 2px rgba(255, 171, 0, 0.15);
+    outline: none;
+}
+
+.contact-submit {
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Make form success and error messages easy to recognize. */
+.contact-form-status {
+    background: rgba(74, 144, 226, 0.18);
+    border-left: 3px solid #ffab00;
+    color: #d3def2;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin: 0 0 24px;
+    padding: 13px 15px;
+}
+
+.contact-form-status strong,
+.cart-notice strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.contact-form-status p,
+.cart-notice p {
+    color: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+
+.contact-form-error {
+    background: rgba(255, 91, 91, 0.1);
+    border-left-color: #ff7777;
+}
+
+.contact-form-note {
+    color: #8095b9;
+    font-size: 0.72rem;
+    line-height: 1.5;
+    margin: 16px 0 0;
+}
+
+/* Stack the product and contact content at tablet widths. */
+@media (max-width: 800px) {
+    .product-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-gallery {
+        min-height: 360px;
+    }
+
+    .product-summary h1 {
+        font-size: clamp(2.2rem, 10vw, 3.8rem);
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-intro h2 {
+        max-width: 600px;
+    }
+}
+
+/* Use a single column for the contact form on small phones. */
+@media (max-width: 560px) {
+    .contact-hero {
+        padding-bottom: 58px;
+        padding-top: 58px;
+    }
+
+    .contact-layout {
+        padding-bottom: 65px;
+        padding-top: 60px;
+    }
+
+    .contact-form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-row .contact-field:last-child {
+        margin-bottom: 20px;
+    }
+}
+
+/* Set the shared page frame and headings for the cart and checkout. */
+.cart-page,
+.checkout-page {
+    background: #181818;
+    min-height: 65vh;
+    padding: 70px clamp(24px, 8vw, 110px) 100px;
+}
+
+.cart-heading,
+.checkout-heading {
+    margin-bottom: 38px;
+}
+
+.cart-heading h1,
+.checkout-heading h1 {
+    font-size: clamp(2.8rem, 6vw, 4.8rem);
+    margin-bottom: 14px;
+}
+
+.cart-heading > p:last-child,
+.checkout-heading > p:last-child {
+    color: #aeb8c9;
+    line-height: 1.7;
+    margin-bottom: 0;
+    max-width: 560px;
+}
+
+/* Show cart and checkout notices with distinct error coloring. */
+.cart-notice {
+    background: rgba(74, 144, 226, 0.18);
+    border-left: 3px solid #ffab00;
+    color: #d3def2;
+    line-height: 1.6;
+    margin: 0 0 28px;
+    padding: 13px 15px;
+}
+
+.cart-error {
+    background: rgba(255, 91, 91, 0.1);
+    border-left-color: #ff7777;
+}
+
+/* Display empty-cart guidance and line items. */
+.cart-empty {
+    background: #0b1f44;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: clamp(28px, 5vw, 55px);
+}
+
+.cart-empty h2 {
+    font-size: clamp(1.7rem, 4vw, 2.5rem);
+    letter-spacing: -0.04em;
+    margin-bottom: 12px;
+}
+
+.cart-empty p {
+    color: #aeb8c9;
+    line-height: 1.7;
+}
+
+.cart-content {
+    align-items: start;
+    display: grid;
+    gap: clamp(28px, 5vw, 65px);
+    grid-template-columns: minmax(0, 1fr) 320px;
+}
+
+.cart-items {
+    min-width: 0;
+}
+
+.cart-item {
+    align-items: center;
+    background: #252525;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    display: grid;
+    gap: 22px;
+    grid-template-columns: 130px minmax(0, 1fr) auto;
+    padding: 20px;
+}
+
+.cart-item:first-child {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.cart-item > img {
+    background: #f0f3f8;
+    height: 110px;
+    object-fit: contain;
+    padding: 8px;
+    width: calc(100% - 16px);
+}
+
+.cart-item-info h2 {
+    font-size: 1rem;
+    line-height: 1.45;
+    margin-bottom: 7px;
+}
+
+.cart-item-info > p {
+    color: #aeb8c9;
+    font-size: 0.82rem;
+    margin-bottom: 13px;
+}
+
+.cart-item-info label {
+    color: #d3def2;
+    font-size: 0.76rem;
+    margin-right: 8px;
+}
+
+.cart-item-info input {
+    background: #0b1f44;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font: inherit;
+    padding: 7px;
+    width: 58px;
+}
+
+/* Highlight item totals and keep cart actions easy to find. */
+.cart-item-total {
+    align-items: flex-end;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cart-item-total strong {
+    color: #ffab00;
+    white-space: nowrap;
+}
+
+.cart-remove,
+.cart-update {
+    background: transparent;
+    border: 0;
+    color: #aeb8c9;
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.76rem;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.cart-remove:hover,
+.cart-update:hover {
+    color: #ffab00;
+}
+
+.cart-update {
+    margin-top: 20px;
+    padding: 8px 0;
+}
+
+/* Summarize the cart and provide the checkout link. */
+.cart-summary {
+    background: #0b1f44;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 26px;
+}
+
+.cart-summary h2 {
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    display: flex;
+    font-size: 1rem;
+    justify-content: space-between;
+    margin: 0 0 16px;
+    padding: 0 0 16px;
+}
+
+.cart-summary h2 strong {
+    color: #ffab00;
+}
+
+.cart-summary > p:not(.eyebrow) {
+    color: #aeb8c9;
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.cart-summary .button {
+    box-sizing: border-box;
+    justify-content: space-between;
+    margin: 10px 0 16px;
+    width: 100%;
+}
+
+.cart-continue {
+    color: #d3def2;
+    display: inline-block;
+    font-size: 0.78rem;
+    text-decoration: none;
+}
+
+.cart-continue:hover {
+    color: #ffab00;
+}
+
+/* Lay out the checkout form beside the order summary. */
+.checkout-layout {
+    align-items: start;
+    display: grid;
+    gap: clamp(28px, 5vw, 65px);
+    grid-template-columns: minmax(0, 1fr) 340px;
+}
+
+.checkout-form {
+    background: #0b1f44;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: clamp(24px, 4vw, 42px);
+}
+
+.checkout-fields > .eyebrow {
+    margin-bottom: 12px;
+}
+
+.checkout-fields > h2,
+.checkout-summary > h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    letter-spacing: -0.04em;
+    margin-bottom: 26px;
+}
+
+.checkout-field-grid {
+    display: grid;
+    gap: 0 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.checkout-field {
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+.checkout-field-wide {
+    grid-column: 1 / -1;
+}
+
+.checkout-field label {
+    color: #ffffff;
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    margin-bottom: 9px;
+    text-transform: uppercase;
+}
+
+.checkout-field label span {
+    color: #8095b9;
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.checkout-field input,
+.checkout-field textarea {
+    background: #142f68;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-sizing: border-box;
+    color: #ffffff;
+    font: inherit;
+    font-size: 0.9rem;
+    padding: 13px 14px;
+    width: 100%;
+}
+
+.checkout-field textarea {
+    resize: vertical;
+}
+
+/* Keep checkout fields focused and make privacy text readable. */
+.checkout-field input:focus,
+.checkout-field textarea:focus {
+    border-color: #ffab00;
+    outline: 2px solid rgba(255, 171, 0, 0.15);
+}
+
+.checkout-privacy-note {
+    color: #8095b9;
+    font-size: 0.74rem;
+    line-height: 1.6;
+}
+
+.checkout-submit {
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* List checkout items and display the order confirmation panel. */
+.checkout-summary {
+    position: sticky;
+    top: 20px;
+}
+
+.checkout-summary > .eyebrow {
+    margin-bottom: 12px;
+}
+
+.checkout-summary > h2 {
+    margin-bottom: 12px;
+}
+
+.checkout-summary-item,
+.checkout-summary-total {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #d3def2;
+    display: flex;
+    font-size: 0.8rem;
+    gap: 14px;
+    justify-content: space-between;
+    line-height: 1.5;
+    padding: 13px 0;
+}
+
+.checkout-summary-item strong,
+.checkout-summary-total strong {
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.checkout-summary-total {
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.checkout-summary-total strong {
+    color: #ffab00;
+}
+
+.checkout-success {
+    background: #0b1f44;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    max-width: 600px;
+    padding: clamp(28px, 5vw, 55px);
+}
+
+.checkout-success > strong {
+    color: #ffab00;
+    display: block;
+    font-size: 2rem;
+    letter-spacing: 0.08em;
+    margin: 10px 0 18px;
+}
+
+.checkout-success > h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    letter-spacing: -0.04em;
+    margin: 0;
+}
+
+.checkout-success > p:not(.eyebrow) {
+    color: #aeb8c9;
+    line-height: 1.7;
+}
+
+/* Put the checkout summary below the form on tablet screens. */
+@media (max-width: 850px) {
+    .cart-content,
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-summary {
+        max-width: none;
+    }
+
+    .checkout-summary {
+        position: static;
+    }
+}
+
+/* Simplify cart rows and checkout fields on small screens. */
+@media (max-width: 600px) {
+    .cart-page,
+    .checkout-page {
+        padding-bottom: 65px;
+        padding-top: 50px;
+    }
+
+    .cart-item {
+        gap: 14px;
+        grid-template-columns: 82px minmax(0, 1fr);
+        padding: 14px 0;
+    }
+
+    .cart-item > img {
+        height: 82px;
+    }
+
+    .cart-item-total {
+        align-items: center;
+        flex-direction: row;
+        grid-column: 2;
+        justify-content: space-between;
+    }
+
+    .checkout-field-grid {
+        grid-template-columns: 1fr;
     }
 }

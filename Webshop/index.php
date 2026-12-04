@@ -1,24 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="Images/Icon.png">
-    <title>Modelcarshop</title>
-</head>
-<body>
-    <div class="header">
-        <a class="logo" href="index.html">
-            <img src="Images/Logo.png" alt="Modelcarshop logo">
-        </a>
-        <nav class="navigation" aria-label="Main navigation">
-            <a href="index.html">Home</a>
-            <a href="store.html">Store</a>
-            <a href="contact.html">Contact</a>
-            <a href="login.html">Login</a>
-        </nav>
-    </div>
+<?php
+$pageTitle = 'Modelcarshop';
+require __DIR__ . '/includes/header.php';
+?>
 
     <main>
         <section class="hero">
@@ -26,7 +9,7 @@
                 <p class="eyebrow">COLLECT YOUR PASSION</p>
                 <h1>Small cars.<br><span>Big character.</span></h1>
                 <p class="hero-text">Discover a carefully selected collection of model cars for collectors, enthusiasts and anyone who loves great design.</p>
-                <a class="button" href="store.html">Explore the collection <span aria-hidden="true">→</span></a>
+                <a class="button" href="store.php">Explore the collection <span aria-hidden="true">→</span></a>
             </div>
             <div class="hero-badge" aria-hidden="true">
                 <span>EST.</span>
@@ -54,7 +37,7 @@
                 <p>From detailed showpieces to pocket-sized icons, find the scale that suits your collection.</p>
             </div>
             <ul class="scale-list">
-                <li><span>01</span><strong>1:18</strong><small>Display size</small></li>
+                <li><span>01</span><strong>1:18</strong><small>Detailed display model</small></li>
                 <li><span>02</span><strong>1:24</strong><small>Classic choice</small></li>
                 <li><span>03</span><strong>1:32</strong><small>Easy to collect</small></li>
                 <li><span>04</span><strong>1:43</strong><small>Collector favourite</small></li>
@@ -63,10 +46,4 @@
         </section>
     </main>
 
-    <footer>
-        <p>Modelcarshop <span>•</span> Built for collectors</p>
-        <a href="contact.html">Get in touch <span aria-hidden="true">→</span></a>
-    </footer>
-</body>
-<script src="script.js"></script>
-</html>
+<?php require __DIR__ . '/includes/footer.php'; ?>
